@@ -1,17 +1,17 @@
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: var(--header-height);
+:root {
+  --main-color: #527D63;
+  --background-color: #EDF5EF;
+  --text-color: #333333;
+  --button-radius: 8px;
 }
 
 body {
-  margin: 0;
-  font-family: var(--font-sans);
-  line-height: 1.8;
-  color: var(--color-text);
-  background: var(--color-bg);
+  background-color: var(--background-color);
+  color: var(--text-color);
 }
 
-img {
-  max-width: 100%;
-  display: block;
+button {
+  background-color: var(--main-color);
+  border-radius: var(--button-radius);
+  color: white;
 }
