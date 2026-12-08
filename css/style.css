@@ -15,25 +15,3 @@ img {
   max-width: 100%;
   display: block;
 }
-/*メンバ紹介*/
-.members-page {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 60px 24px;
-}
-
-.members-header {
-  text-align: center;
-  margin-bottom: 48px;
-}
-
-.members-header h1 {
-  font-size: 2rem;
-  color: var(--color-text);
-  margin-bottom: 12px;
-}
-
-.members-header p {
-  color: var(--color-text);
-  margin: 0;
-}
