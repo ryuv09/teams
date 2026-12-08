@@ -1,0 +1,17 @@
+:root {
+  --main-color: #527D63;
+  --background-color: #EDF5EF;
+  --text-color: #333333;
+  --button-radius: 8px;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+button {
+  background-color: var(--main-color);
+  border-radius: var(--button-radius);
+  color: white;
+}
