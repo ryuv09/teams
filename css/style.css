@@ -15,3 +15,25 @@ button {
   border-radius: var(--button-radius);
   color: white;
 }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px; 
+  text-align: center;
+}
+
+.team-name {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.catchphrase {
+  font-size: 1.5rem;
+  font-weight: normal;
+  opacity: 0.9;
+}
