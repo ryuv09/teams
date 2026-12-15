@@ -37,3 +37,25 @@ button {
   font-weight: normal;
   opacity: 0.9;
 }
+
+/* チーム紹介文のセクション */
+.about {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  color: #333333;
+  line-height: 1.8;
+}
+
+.about h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.about p {
+  font-size: 1.05rem;
+}
